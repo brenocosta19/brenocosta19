@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Breno
 
-<!--
-**brenocosta19/brenocosta19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedor focado em **aplicações web e mobile**, com interesse em performance, boas práticas e código limpo ⏳  
+Gosto de aprender construindo projetos reais e evoluir um pouco todos os dias.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
+- **Golang**
+- Node.js
+- React
+- React Native
+- APIs REST
+- Bancos de dados SQL e NoSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ O que você vai encontrar aqui
+- Projetos de estudo e prática
+- Aplicações backend e fullstack
+- Experimentos com novas tecnologias
+- Código organizado e focado em aprendizado contínuo
+
+## 🎯 Objetivo
+Evoluir como desenvolvedor, aprofundar conhecimentos em backend (especialmente com Go) e criar soluções simples, eficientes e escaláveis.
+
+---
+
+📌 Sempre aprendendo, sempre construindo.
