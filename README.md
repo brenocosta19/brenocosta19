@@ -4,12 +4,14 @@ Sou desenvolvedor focado em **aplicações web e mobile**, com interesse em perf
 Gosto de aprender construindo projetos reais e evoluir um pouco todos os dias.
 
 ## 🚀 Tecnologias
-- **Golang**
-- Node.js
-- React
-- React Native
-- APIs REST
-- Bancos de dados SQL e NoSQL
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" />
+</p>
 
 ## 🛠️ O que você vai encontrar aqui
 - Projetos de estudo e prática
